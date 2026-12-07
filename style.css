@@ -1,0 +1,252 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #172b4d;
+    line-height: 1.6;
+}
+
+/* HEADER AND NAVIGATION */
+header {
+    background-color: #102a43;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #79d6a3;
+}
+
+/* HOME HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #102a43, #176b58);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.tagline {
+    color: #a9e8c3;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    font-size: 17px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #75d69a;
+    color: #102a43;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #ffffff;
+}
+
+/* INTRODUCTION AND FEATURES */
+.intro {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 45%;
+    min-width: 260px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    text-align: left;
+}
+
+.feature h3 {
+    color: #176b58;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    margin-bottom: 18px;
+}
+
+.feature a {
+    color: #176b58;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* OTHER PAGE CONTENT */
+.page-hero {
+    background: linear-gradient(135deg, #102a43, #176b58);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.content h2 {
+    color: #176b58;
+    margin: 28px 0 12px;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+.content ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.content li {
+    margin-bottom: 9px;
+}
+
+.content-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* BUTTONS AND LINKS */
+.content a {
+    color: #176b58;
+}
+
+/* DEMO FORM */
+.demo-form {
+    background: #eef5f1;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.demo-form label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 5px;
+}
+
+.demo-form input,
+.demo-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5df;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    .feature {
+        width: 100%;
+    }
+
+    .page-hero h1 {
+        font-size: 32px;
+    }
+}
