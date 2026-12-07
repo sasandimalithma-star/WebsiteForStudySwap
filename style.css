@@ -250,3 +250,11 @@ footer p {
         font-size: 32px;
     }
 }
+/* STUDYSWAP LOGO */
+.site-logo {
+    height: 60px;
+    width: auto;
+    max-width: 260px;
+    object-fit: contain;
+    display: block;
+}
