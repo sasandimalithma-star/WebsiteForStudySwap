@@ -16,18 +16,28 @@ body {
 header {
     background-color: #102a43;
     color: white;
-    padding: 22px 7%;
+    padding: 15px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 20px;
+    min-height: 95px;
+    box-sizing: border-box;
 }
 
 .logo {
     font-size: 27px;
     font-weight: bold;
     color: #ffffff;
+}
+
+.site-logo {
+    height: 85px;
+    width: auto;
+    max-width: 280px;
+    object-fit: contain;
+    display: block;
 }
 
 nav {
