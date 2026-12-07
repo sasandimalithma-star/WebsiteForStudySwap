@@ -313,3 +313,65 @@ footer p {
     background-color: #12345a;
     color: white;
 }
+/* HOME PAGE FEATURE CARDS */
+
+.intro {
+    padding: 75px 7%;
+    text-align: center;
+    background-color: #f5f8fa;
+}
+
+.intro h2 {
+    font-size: 32px;
+    color: #102a43;
+    margin-bottom: 40px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.feature {
+    background-color: white;
+    padding: 35px;
+    border-radius: 14px;
+    flex: 1;
+    min-width: 260px;
+    max-width: 450px;
+    text-align: left;
+    border: 1px solid #e2eaf0;
+    box-shadow: 0 5px 18px rgba(16, 42, 67, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(16, 42, 67, 0.13);
+}
+
+.feature h3 {
+    color: #176b58;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #526575;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.feature a {
+    color: #176b58;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.feature a:hover {
+    text-decoration: underline;
+}
