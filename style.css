@@ -107,12 +107,20 @@ nav a:hover {
     display: inline-block;
     background-color: #75d69a;
     color: #102a43;
-    padding: 13px 28px;
-    border-radius: 6px;
+    padding: 14px 30px;
+    border-radius: 8px;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+.button:hover {
+    background-color: #91e5ad;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.2);
+}
 .button:hover {
     background-color: #ffffff;
 }
